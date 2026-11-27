@@ -18,7 +18,7 @@ export default function Index() {
       <FlatList
         //ข้อมูลมาจากไหน
         data={products}
-        //คีย์หลักคืออะไร
+        //คีย์หลักคืออะไร 
         keyExtractor={(item) => item.id}
         //ใช้ ui หน้าตาแบบไหนแสดงผล
         renderItem={({ item }) => (
