@@ -31,7 +31,7 @@ export default function Index() {
           />
         )}
       />
-      <Text>Edit src/app/index.tsx to edit this screen.</Text>
+      
     </View>
   );
 }
